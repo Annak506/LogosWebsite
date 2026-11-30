@@ -253,6 +253,22 @@ Ieder mens draagt een schat aan verhalen in zich. In deze cursus ontdek je hoe j
         </p>
         </div> */}
 
+         <div id="magischrealisme" className = "magischerealisme white-block">
+        <p>
+          <strong>Magisch Realisme </strong>
+          <br style={{ marginBottom: "5px" }} />
+Wat als een huis herinneringen bewaart, de tijd plotseling stilstaat of een alledaagse gebeurtenis een magische wending krijgt?
+
+In deze online schrijfcursus ontdek je de betoverende wereld van het magisch realisme. Je leert hoe je het gewone bijzonder maakt en het onmogelijke vanzelfsprekend laat lijken.
+          <details>
+            <summary>Lees meer</summary>
+Met verrassende schrijfopdrachten verken je de kracht van verbeelding, symboliek, dromen en mysterie. Je leert sfeervolle verhalen schrijven waarin het wonderlijke op een vanzelfsprekende manier deel uitmaakt van het dagelijks leven.
+Deze cursus nodigt je uit om met andere ogen naar de wereld te kijken.
+Want soms schuilt de grootste magie in het alledaagse          </details>
+        </p>
+        </div>
+
+
         <div id="expats" className = "expats light-blue-block">
         <p>
           <strong>Creatief schrijven voor expats en reizigers </strong>
@@ -352,20 +368,6 @@ Een gedicht begint met verwondering en krijgt vorm door aandacht voor taal.
         </div>
 
 
- <div id="magischrealisme" className = "magischerealisme white-block">
-        <p>
-          <strong>Magisch Realisme </strong>
-          <br style={{ marginBottom: "5px" }} />
-Wat als een huis herinneringen bewaart, de tijd plotseling stilstaat of een alledaagse gebeurtenis een magische wending krijgt?
-
-In deze online schrijfcursus ontdek je de betoverende wereld van het magisch realisme. Je leert hoe je het gewone bijzonder maakt en het onmogelijke vanzelfsprekend laat lijken.
-          <details>
-            <summary>Lees meer</summary>
-Met verrassende schrijfopdrachten verken je de kracht van verbeelding, symboliek, dromen en mysterie. Je leert sfeervolle verhalen schrijven waarin het wonderlijke op een vanzelfsprekende manier deel uitmaakt van het dagelijks leven.
-Deze cursus nodigt je uit om met andere ogen naar de wereld te kijken.
-Want soms schuilt de grootste magie in het alledaagse          </details>
-        </p>
-        </div>
 
 
 

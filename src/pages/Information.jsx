@@ -53,15 +53,8 @@ useEffect(() => {
             iets voor jou. <br />
           </span>
           <span className="bullet-point">
-          ✎ Verwacht je dat hetgeen je schrijft veel emoties op zal roepen,
-            bijvoorbeeld omdat je jouw levensverhaal of familiegeschiedenis wil 
-            schrijven? Denk dan eens aan de cursus{" "}
-            <strong> ‘Het persoonlijk verhaal'</strong>.
-          </span>
-          <span className="bullet-point">
-          ✎ Wil je vooral graag schrijven om te verwerken of te groeien, kijk
-            dan naar de cursus
-            <strong> ‘Schrijftherapie en empowerment’</strong>.
+          ✎ Wil je jouw levensverhaal of dat van iemand anders schrijven? Denk dan eens aan de cursus  
+            <strong> ‘Levensverhalen schrijven’</strong>.
           </span>
           <span className="bullet-point">
           ✎ Ben je een expat of reiziger die zijn ervaringen in het buitenland op een creatieve manier wil vastleggen? Ontdek dan onze module <strong>‘Creatief Schrijven voor Expats en Reizigers’</strong>.
@@ -70,17 +63,20 @@ useEffect(() => {
           ✎ Wil je verhalen creëren voor alles van babyboek tot jeugdroman en leren hoe je elke leeftijdsgroep weet te raken? Kies dan voor <strong>  ‘Kinderverhalen Schrijven’ </strong>.
           </span>
           <span className="bullet-point">
-            ✎ Wil je leren hoe je spanning opbouwt, onverwachte plotwendingen creëert en verhalen schrijft die je lezers tot het einde op het puntje van hun stoel houden? Kies dan voor <strong> ‘Thrillers schrijven’ </strong>.
+            ✎ Wil je leren hoe je spanning opbouwt, onverwachte plotwendingen creëert en verhalen schrijft die je lezers tot het einde op het puntje van hun stoel houden? Kies dan voor <strong> ‘Thrillers & detectives schrijven’ </strong>.
           </span>
           <span className="bullet-point">
           ✎ Droom je ervan om theaterstukken te schrijven en wil je leren hoe je jouw creativiteit vertaalt naar het theater? Meld je aan voor <strong>‘Schrijf je eigen toneelstuk’ </strong>
           </span>
-
+          <span className="bullet-point">
+            ✎ Houd je van poëzie en wil je zelf ook graag (meer) gedichten schrijven, denk dan aan de cursus <strong>‘Poëzie’</strong>.
+          </span>
+            <span className="bullet-point">
+            Ben je gefascineerd door de verhalen van Murakami, García Márquez en Isabel Allende, waarin magie en werkelijkheid naadloos in elkaar overvloeien? Wil je zelf ontdekken hoe je het buitengewone op een natuurlijke manier verweeft met het alledaagse? Schrijf je dan in voor de cursus <strong>'Magisch realistisch schrijven'</strong>       
+               </span>
 
           <br style={{ marginBottom: "5px" }} />
-          Bij alle cursussen krijg je begeleiding van Hetty en Anna; soms wat
-          meer Hetty, soms wat meer Anna. Samen met jou bepalen we wat voor jou
-          het beste zal werken. Neem gerust contact met ons op voor informatie.
+          Neem gerust contact met ons op voor informatie.
           We helpen je met het uitkiezen van de cursus die bij jou past.
         </p>
 
@@ -122,7 +118,7 @@ Het Logos Team
           </p>
         </div> */}
 
-
+{/*
         
         <div className="nieuws">
   <p> <strong>
@@ -188,7 +184,7 @@ Het Logos Team
   </details>
 </div>
 
-
+*/}
 
 
         <div id="ambacht" className = "ambacht white-block">
@@ -211,15 +207,7 @@ Het Logos Team
             geboden, en wordt jouw geschreven werk besproken. Tevens is er de
             mogelijkheid om naast het schrijven van verhalen te experimenteren
             met dialogen, monologen, gedichten, liedteksten, scenarioschrijven
-            en/of strips. Hoewel de nadruk voornamelijk ligt op het
-            ambachtelijke aspect van schrijven, kan naast de begeleiding van de
-            schrijfdocent, gesprekken met de coach van toegevoegde waarde zijn.
-            Zij biedt ondersteuning bij verschillende vraagstukken, zoals het
-            overwinnen van een writers block, het stellen van prioriteiten en
-            het creëren van een schrijfplanning. Daarnaast biedt ze verdiepende
-            gesprekken om nieuwe onderwerpen te verkennen en helpt ze je om je
-            innerlijke saboteur uit te schakelen. Samen zullen we je
-            schrijfvaardigheden naar een hoger niveau brengen. Ontdek je
+            en/of strips. Ontdek je
             schrijftalent en schrijf je in voor onze training ‘Schrijven als
             ambacht’.
           </details>
@@ -228,29 +216,25 @@ Het Logos Team
 
         <div id="persoonlijk" className="persoonlijk light-blue-block" >
         <p>
-          <strong> Het persoonlijk verhaal</strong> 
+          <strong> Levensverhalen schrijven </strong> 
           <br style={{ marginBottom: "5px" }} />
-          Bij 'het persoonlijk verhaal' krijg je de kans om niet alleen beter te
-          schrijven, maar ook om diepgaande emoties te verkennen en te
-          verwerken. Of je nu je autobiografie wilt schrijven of je
-          familieverhaal wilt delen, we begrijpen dat schrijven soms veel kan oproepen.
+          Het opschrijven van jouw levensverhalen helpt je om herinneringen te bewaren, betekenis te geven aan ervaringen en iets waardevols na te laten. Je zet jouw persoonlijke geschiedenis op papier, voor jezelf én eventueel voor anderen, zoals kinderen, kleinkinderen of een breder publiek
           <details>
             <summary>Lees meer</summary>
-            Naast het aanleren van ambachtelijke schrijftechnieken, bieden we
-            daarom ook ondersteuning bij het verwerken van de emoties die het
-            schrijven bij je oproept. Onze coach biedt ondersteuning en treedt
-            op als klankbord. Ze kan je helpen nieuwe ideeën en inzichten te
-            ontdekken door vragen te stellen en kan je begeleiden bij het omgaan
-            met onder andere faalangst, onzekerheid en andere gevoelens die het
-            schrijfproces teweeg kunnen brengen, zoals verdriet, vreugde, angst,
-            frustratie, verwarring, nostalgie en hoop. Ons uitgangspunt bij deze
-            cursus is: <em>“True stories, well told”</em>.
+            Leven is loslaten en vasthouden. Loslaten van onvervulde dromen en ambities, gemiste kansen, verbroken relaties en afgesloten levensfasen. Tegelijkertijd vasthouden aan mooie herinneringen, aan alles wat van waarde is, aan liefdevolle relaties en aan het besef dat elke levensfase haar eigen bijzondere momenten kent.
+In de online cursus Levensverhalen schrijven ga je op een persoonlijke en creatieve manier met deze thema’s aan de slag.
+Onder deskundige begeleiding krijg je praktische handvatten aangereikt om herinneringen om te zetten in aansprekende verhalen. Je leert hoe je structuur aanbrengt, hoe je jouw eigen schrijfstijl ontwikkelt en hoe je met plezier en vertrouwen schrijft.
+
+Je kunt ervoor kiezen om je hele levensverhaal te verkennen, maar ook om te focussen op een specifiek thema, een bijzondere periode of een gebeurtenis die voor jou betekenisvol is.
+
+Ieder mens draagt een schat aan verhalen in zich. In deze cursus ontdek je hoe je die verhalen tot leven brengt en vastlegt – op een manier die recht doet aan jouw unieke ervaringen.
+
             <br style={{ marginBottom: "5px" }} />
           </details>
         </p>
         </div>
 
-        <div id="schrijftherapie" className="schrijftherapie white-block ">
+       {/* } <div id="schrijftherapie" className="schrijftherapie white-block ">
         <p>
           <strong> Schrijftherapie en empowerment</strong>
           <br style={{ marginBottom: "5px" }} />
@@ -267,7 +251,7 @@ Het Logos Team
             schrijven van teksten.
           </details>
         </p>
-        </div>
+        </div> */}
 
         <div id="expats" className = "expats light-blue-block">
         <p>
@@ -301,7 +285,7 @@ In deze lessen maak je kennis met verschillende leeftijdscategorieën en onderzo
 
           <div id="thrillers" className = "thrillers light-blue-block ">
         <p>
-          <strong>Thrillers schrijven </strong>
+          <strong>Thrillers & detectives schrijven </strong>
           <br style={{ marginBottom: "5px" }} />
           In de online cursus Thrillers schrijven maak je kennis met de basisvaardigheden van het schrijversvak, met natuurlijk het accent op… spanning!
 Leer hoe je een geloofwaardig en meeslepend plot opbouwt, hoe cliffs, timing en tijd bijdragen aan een spannend verhaal, en hoe je levensechte karakters tot leven brengt. Ook duik je in de verschillende thrillergenres.
@@ -345,6 +329,43 @@ Leer hoe je een geloofwaardig en meeslepend plot opbouwt, hoe cliffs, timing en 
 </div>
 
 
+  <div id="poezie" className = "poezie light-blue-block ">
+        <p>
+          <strong> Poëzie </strong>
+          <br style={{ marginBottom: "5px" }} />
+         =Ontdek de kunst van het dichten
+
+Poëzie begint met aandacht. Voor woorden, klanken, beelden en de wereld om je heen. Maar een goed gedicht vraagt ook om vakmanschap: om kiezen, schrappen, schaven en opnieuw beginnen.
+
+In deze inspirerende online schrijfcursus ontdek je hoe je met taal, ritme, klank en beeldspraak een gedicht tot leven brengt.
+          <details>
+            <summary>Lees meer</summary>
+Met verrassende schrijfopdrachten verken je zowel vaste dichtvormen als het vrije vers. Je schrijft gedichten rond uiteenlopende thema’s en ontdekt hoe vorm en inhoud elkaar kunnen versterken.
+
+Je leert ambachtelijk werken aan je poëzie: van de eerste ingeving tot een zorgvuldig opgebouwd en afgewerkt gedicht. Daarbij ontwikkel je stap voor stap je eigen poëtische stem.
+
+Of je nu voor het eerst een gedicht schrijft of al langer dicht, deze cursus biedt inspiratie, uitdaging en verdieping.
+
+Een gedicht begint met verwondering en krijgt vorm door aandacht voor taal.
+          </details>
+        </p>
+        </div>
+
+
+ <div id="magischrealisme" className = "magischerealisme white-block">
+        <p>
+          <strong>Magisch Realisme </strong>
+          <br style={{ marginBottom: "5px" }} />
+Wat als een huis herinneringen bewaart, de tijd plotseling stilstaat of een alledaagse gebeurtenis een magische wending krijgt?
+
+In deze online schrijfcursus ontdek je de betoverende wereld van het magisch realisme. Je leert hoe je het gewone bijzonder maakt en het onmogelijke vanzelfsprekend laat lijken.
+          <details>
+            <summary>Lees meer</summary>
+Met verrassende schrijfopdrachten verken je de kracht van verbeelding, symboliek, dromen en mysterie. Je leert sfeervolle verhalen schrijven waarin het wonderlijke op een vanzelfsprekende manier deel uitmaakt van het dagelijks leven.
+Deze cursus nodigt je uit om met andere ogen naar de wereld te kijken.
+Want soms schuilt de grootste magie in het alledaagse          </details>
+        </p>
+        </div>
 
 
 
@@ -356,9 +377,7 @@ Leer hoe je een geloofwaardig en meeslepend plot opbouwt, hoe cliffs, timing en 
           Praktische informatie 
         </h2>
         <h3>
-          Elke individuele cursus bestaat uit tien online
-          bijeenkomsten van een uur en kost 500 euro. Het is ook mogelijk om
-          losse lessen te boeken voor 55 euro per les.
+          Elke individuele cursus bestaat uit tien lessen en kost € 695. Per les is er een online bijeenkomst van 45 minuten en wordt er 15 minuten besteed aan het lezen van je schrijfopdrachten en het geven van persoonlijke feedback. Het is ook mogelijk om losse lessen te boeken voor € 75 per les.
         </h3>
         <h4 class="vragen">
           Voor vragen en aanmelden, email ons en we nemen snel contact met je

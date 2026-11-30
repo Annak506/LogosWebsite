@@ -22,8 +22,8 @@ export default function Home() {
     </div>
 
     <div className="quote-container">
-      <div className="quote">  <p> De lessen hebben me zowel als schrijver en als persoon laten groeien. Mijn schrijfvaardigheden zijn naar een hoger niveau getild, terwijl het proces tegelijkertijd ruimte gaf voor zelfreflectie en persoonlijke groei. Een unieke combinatie van schrijfkunst en coaching. <p className="names"> - Joyce, 43, Gouda</p> </p> </div>
-     <div className = "quote"> <p> Ik kwam hier om beter te leren schrijven, maar vertrok met zoveel meer. De sessies hielpen me niet alleen om mijn schrijfstijl te verfijnen, maar ook om mijn innerlijke wereld te verkennen en te verwerken. Het was een plek waar techniek en therapie naadloos samenkwamen. Heel inspirerend! <p className="names"> - Annemette, 32, Bonaire </p> </p> </div>
+      <div className="quote">  <p> De lessen hebben me zowel als schrijver en als persoon laten groeien. Mijn schrijfvaardigheden zijn naar een hoger niveau getild en ik heb meer zelfvertrouwen en plezier gekregen in het schrijven. Heel inspirerend!  <p className="names"> - Tiny, 44, Utrecht </p> </p> </div>
+     <div className = "quote"> <p> Ik kwam hier om beter te leren schrijven, maar vertrok met zoveel meer. Ik weet nu welke verhalen ik wil vertellen, en welke stappen ik moet nemen om ze op papier te zetten. Mijn personages zijn tot leven gekomen en de structuur staat als een huis. Dank Hetty en Anna!  <p className="names"> - Elise, 32, Bonaire </p> </p> </div>
     </div>
 
     </div>

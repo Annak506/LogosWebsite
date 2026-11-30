@@ -23,7 +23,7 @@ export default function Reviews(){
           <br></br>
 
           <span className="bullet-point">
-          ✎ 'Voordat ik aan de cursus begon, had ik altijd het gevoel dat er een innerlijke saboteur over mijn schouder meelas, fluisterend dat mijn werk niet goed genoeg was. Zinnen werden genadeloos afgekraakt met opmerkingen als ‘die beginzin is echt niet mooi' en 'dit gaat echt nooit uitgegeven worden'. Dit blokkeerde me volledig en leidde tot een verlammend writer's block. Maar dankzij de coachingsgesprekken met Anna heb ik geleerd om deze negatieve stem te herkennen en los te laten. Ze hielp me vertrouwen op mijn eigen schrijfstem en gaf me de tools om mijn innerlijke criticus te overstijgen. Nu kan ik eindelijk vrijuit schrijven, zonder die constante zelfkritiek.'
+          ✎ 'Voordat ik aan de cursus begon, had ik altijd het gevoel dat er een innerlijke saboteur over mijn schouder meelas, fluisterend dat mijn werk niet goed genoeg was. Zinnen werden genadeloos afgekraakt met opmerkingen als ‘die beginzin is echt niet mooi' en 'dit gaat echt nooit uitgegeven worden'. Dit blokkeerde me volledig en leidde tot een verlammend writer's block. Maar dankzij de schrijflessen met Anna heb ik geleerd om deze negatieve stem te herkennen en los te laten. Ze hielp me vertrouwen op mijn eigen schrijfstem en gaf me de tools om mijn innerlijke criticus te overstijgen. Nu kan ik eindelijk vrijuit schrijven, zonder die constante zelfkritiek.'
           <span className="reviewName"> - Lisa (37 jaar), Den Haag</span>
           </span>
           <br></br>
@@ -43,7 +43,7 @@ export default function Reviews(){
          
         
           <span className="bullet-point">
-          ✎ 'Anna en Hetty verdienen goud. Enerzijds werd ik zeer gestimuleerd om werkelijk alles van mij af te schrijven en het gewoon op papier te krijgen. Anderzijds was er ondersteuning om de echt moeilijke momenten nog dichter naar mijzelf toe te schrijven. Het waren nooit zomaar een paar woorden op papier, maar nu is het echt mijn kindje geworden. Bedankt!' <span className="reviewName">-  I.K. Magnus (31 jaar) </span>
+          ✎ 'Logos verdient goud. Enerzijds werd ik zeer gestimuleerd om werkelijk alles van mij af te schrijven en het gewoon op papier te krijgen. Anderzijds was er ondersteuning om de echt moeilijke momenten nog dichter naar mijzelf toe te schrijven. Het waren nooit zomaar een paar woorden op papier, maar nu is het echt mijn kindje geworden. Bedankt!' <span className="reviewName">-  I.K. Magnus (31 jaar) </span>
           </span>
 
           <br style={{ marginBottom: "5px" }} />

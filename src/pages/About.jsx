@@ -27,25 +27,12 @@ export default function About() {
           <p>
             Achter Logos Schrijven & Coaching schuilt een duo dat zich richt op
             het bevorderen van welzijn door middel van schrijven.{" "}
-            <strong> Hetty Kleinloog </strong> (1958) met meer dan 25 jaar
-            ervaring als auteur en schrijfdocent bij o.a. de
-            Schrijversacademie, de Volksuniversiteit en diverse
-            (theater)opleidingen, heeft vanuit haar rol als begeleider van
-            talloze cursisten kunnen ervaren dat creatief schrijven iets is dat
-            iedereen kan leren. In de schrijfbegeleiding die zij geeft richt zij
-            zich op de ambachtelijke kant van het schrijversvak en ondersteunt
-            zij de cursisten in het vormgeven van verhalen die raken.
+            <strong> Hetty Kleinloog </strong> (1958) met meer dan 25 jaar ervaring als auteur en schrijfdocent bij o.a. de Schrijversacademie, de Volksuniversiteit en diverse (theater)opleidingen, heeft vanuit haar rol als begeleider van talloze cursisten kunnen ervaren dat creatief schrijven iets is dat iedereen kan leren. Als auteur heeft zij meerdere boeken op haar naam staan. In februari 2027 verschijnt haar tiende boek, <em>Moord in de Amazone</em>. In de schrijfbegeleiding die zij geeft richt zij zich op de ambachtelijke kant van het schrijversvak en ondersteunt zij de cursisten in het vormgeven van verhalen die raken.
+
+
           </p>
           <p>
-            Naast Hetty staat <strong> Anna Kleinloog </strong> (1993), opgeleid
-            als psycholoog en orthopedagoog, die haar expertise heeft ingezet in
-            o.a. de ggz en de verslavingszorg, waar schrijven werd gebruikt als
-            een vorm van behandeling. Anna’s achtergrond in zowel de klinische
-            psychologie als de Schrijversacademie stelt haar in staat om de
-            therapeutische aspecten van het schrijven te begrijpen en te
-            integreren in de aanpak van Schrijfcoaching. Schrijven kan een
-            krachtig middel zijn om emoties te uiten, trauma’s te verwerken en
-            een nieuw perspectief op het leven te creëren.
+            Naast Hetty staat <strong> Anna Kleinloog </strong> (1993), opgeleid als psycholoog en orthopedagoog. Ze heeft haar expertise onder meer ingezet in de ggz en de verslavingszorg, waar schrijven als therapeutisch middel werd gebruikt. Haar achtergrond in de psychologie combineert ze met haar passie voor schrijven. Zo studeerde ze aan de Schrijversacademie en volgde ze diverse internationale schrijfcursussen. Anna heeft in Engeland, Schotland, Canada, Turkije en Algerije gewoond en blogde over haar reizen en ervaringen in het buitenland. Daarnaast is ze auteur van het kinderboek <em>Jacob en de magische olifant</em>.
           </p>
           <p>
             <em>

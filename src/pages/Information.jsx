@@ -349,7 +349,7 @@ Leer hoe je een geloofwaardig en meeslepend plot opbouwt, hoe cliffs, timing en 
         <p>
           <strong> Poëzie </strong>
           <br style={{ marginBottom: "5px" }} />
-         Ontdek de kunst van het dichten
+Ontdek de kunst van het dichten
 
 Poëzie begint met aandacht. Voor woorden, klanken, beelden en de wereld om je heen. Maar een goed gedicht vraagt ook om vakmanschap: om kiezen, schrappen, schaven en opnieuw beginnen.
 

@@ -35,12 +35,13 @@ function App() {
       <button className="dropbtn">Cursussen ▼</button>
       <div className="dropdown-content">
         <Link to="/information#ambacht">Schrijven als ambacht</Link>
-        <Link to="/information#persoonlijk">Het persoonlijk verhaal</Link>
-        <Link to="/information#schrijftherapie">Schrijftherapie en empowerment</Link>
+        <Link to="/information#persoonlijk">Levensverhalen schrijven</Link>
         <Link to="/information#expats">Expats en reizigers</Link>
         <Link to="/information#kinderen">Kinderverhalen</Link>
         <Link to="/information#thrillers">Thrillers </Link>
         <Link to="/information#theater">Theater</Link>
+        <Link to="/information#poezie">Poëzie</Link>
+        <Link to="/information#magischrealisme">Magisch Realisme</Link>
       </div>
     </div>
 

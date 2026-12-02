@@ -72,7 +72,7 @@ useEffect(() => {
             ✎ Houd je van poëzie en wil je zelf ook graag (meer) gedichten schrijven, denk dan aan de cursus <strong>‘Poëzie’</strong>.
           </span>
             <span className="bullet-point">
-            Ben je gefascineerd door de verhalen van Murakami, García Márquez en Isabel Allende, waarin magie en werkelijkheid naadloos in elkaar overvloeien? Wil je zelf ontdekken hoe je het buitengewone op een natuurlijke manier verweeft met het alledaagse? Schrijf je dan in voor de cursus <strong>'Magisch realistisch schrijven'</strong>       
+            ✎ Ben je gefascineerd door de verhalen van Murakami, García Márquez en Isabel Allende, waarin magie en werkelijkheid naadloos in elkaar overvloeien? Wil je zelf ontdekken hoe je het buitengewone op een natuurlijke manier verweeft met het alledaagse? Schrijf je dan in voor de cursus <strong>'Magisch realistisch schrijven'</strong>       
                </span>
 
           <br style={{ marginBottom: "5px" }} />
@@ -253,7 +253,7 @@ Ieder mens draagt een schat aan verhalen in zich. In deze cursus ontdek je hoe j
         </p>
         </div> */}
 
-         <div id="magischrealisme" className = "magischerealisme white-block">
+         <div id="magischrealisme" className = "magischrealisme white-block">
         <p>
           <strong>Magisch Realisme </strong>
           <br style={{ marginBottom: "5px" }} />
@@ -349,7 +349,7 @@ Leer hoe je een geloofwaardig en meeslepend plot opbouwt, hoe cliffs, timing en 
         <p>
           <strong> Poëzie </strong>
           <br style={{ marginBottom: "5px" }} />
-         =Ontdek de kunst van het dichten
+         Ontdek de kunst van het dichten
 
 Poëzie begint met aandacht. Voor woorden, klanken, beelden en de wereld om je heen. Maar een goed gedicht vraagt ook om vakmanschap: om kiezen, schrappen, schaven en opnieuw beginnen.
 

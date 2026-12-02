@@ -35,6 +35,19 @@ export default function About() {
             Naast Hetty staat <strong> Anna Kleinloog </strong> (1993), opgeleid als psycholoog en orthopedagoog. Ze heeft haar expertise onder meer ingezet in de ggz en de verslavingszorg, waar schrijven als therapeutisch middel werd gebruikt. Haar achtergrond in de psychologie combineert ze met haar passie voor schrijven. Zo studeerde ze aan de Schrijversacademie en volgde ze diverse internationale schrijfcursussen. Anna heeft in Engeland, Schotland, Canada, Turkije en Algerije gewoond en blogde over haar reizen en ervaringen in het buitenland. Daarnaast is ze auteur van het kinderboek <em>Jacob en de magische olifant</em>.
           </p>
           <p>
+
+            <p>
+  Benieuwd naar wat wij zelf schrijven? Ontdek onze romans,
+  kinderboeken en andere publicaties op{" "}
+  <Link
+    to="/books"
+    onClick={scrollToTop}
+    className="books-link"
+  >
+    onze boekenpagina.
+  </Link>
+</p>
+
             <em>
               Contactgegevens
             </em>

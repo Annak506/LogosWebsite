@@ -1031,3 +1031,14 @@ nav {
     font-size: 0.82rem;
   }
 }
+
+
+.books-link {
+  color: #467b7c;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.books-link:hover {
+  color: #294f5d;
+}

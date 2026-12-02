@@ -40,7 +40,7 @@ export default function About() {
   Benieuwd naar wat wij zelf schrijven? Ontdek onze romans,
   kinderboeken en andere publicaties op{" "}
   <Link
-    to="/books"
+    to="/boeken"
     onClick={scrollToTop}
     className="books-link"
   >

@@ -8,7 +8,7 @@ import Expats from './pages/Expats';
 import Contact from './pages/Contact';
 import Reviews from './pages/Reviews';
 import Redactie from './pages/Redactie';
-import Books from './pages/books';
+import Books from './pages/boeken';
 
 import './App.css';
 

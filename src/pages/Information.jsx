@@ -60,13 +60,13 @@ useEffect(() => {
           ✎ Ben je een expat of reiziger die zijn ervaringen in het buitenland op een creatieve manier wil vastleggen? Ontdek dan onze module <strong>‘Creatief Schrijven voor Expats en Reizigers’</strong>.
           </span>
           <span className="bullet-point">
-          ✎ Wil je verhalen creëren voor alles van babyboek tot jeugdroman en leren hoe je elke leeftijdsgroep weet te raken? Kies dan voor <strong>  ‘Kinderverhalen Schrijven’ </strong>.
+          ✎ Wil je leren schrijven voor kinderen van verschillende leeftijden, van babyboek tot jeugdroman, en ontdekken hoe je jouw verhaal afstemt op de belevingswereld van elke leeftijdsgroep? Kies dan voor <strong>  ‘Kinderverhalen Schrijven’ </strong>.
           </span>
           <span className="bullet-point">
             ✎ Wil je leren hoe je spanning opbouwt, onverwachte plotwendingen creëert en verhalen schrijft die je lezers tot het einde op het puntje van hun stoel houden? Kies dan voor <strong> ‘Thrillers & detectives schrijven’ </strong>.
           </span>
           <span className="bullet-point">
-          ✎ Droom je ervan om theaterstukken te schrijven en wil je leren hoe je jouw creativiteit vertaalt naar het theater? Meld je aan voor <strong>‘Schrijf je eigen toneelstuk’ </strong>
+          ✎ Droom je ervan om theaterteksten te schrijven en wil je leren hoe je jouw creativiteit vertaalt naar het theater? Meld je aan voor <strong>‘Schrijf je eigen toneelstuk’ </strong>
           </span>
           <span className="bullet-point">
             ✎ Houd je van poëzie en wil je zelf ook graag (meer) gedichten schrijven, denk dan aan de cursus <strong>‘Poëzie’</strong>.
@@ -191,7 +191,7 @@ Het Logos Team
         <p>
           <strong>Schrijven als ambacht </strong>
           <br style={{ marginBottom: "5px" }} />
-          Deze training is voor iedereen die van taal houdt! Wil je graag een
+          Deze training is voor iedereen die van taal houdt. Wil je graag een
           verhaal op papier zetten? Of ben je nieuwsgierig naar je
           schrijfvaardigheden en wil je ontdekken welke schrijfvorm het beste
           bij je past? In deze toegankelijke cursus ga je aan de slag met het
@@ -221,7 +221,7 @@ Het Logos Team
           Het opschrijven van jouw levensverhalen helpt je om herinneringen te bewaren, betekenis te geven aan ervaringen en iets waardevols na te laten. Je zet jouw persoonlijke geschiedenis op papier, voor jezelf én eventueel voor anderen, zoals kinderen, kleinkinderen of een breder publiek
           <details>
             <summary>Lees meer</summary>
-            Leven is loslaten en vasthouden. Loslaten van onvervulde dromen en ambities, gemiste kansen, verbroken relaties en afgesloten levensfasen. Tegelijkertijd vasthouden aan mooie herinneringen, aan alles wat van waarde is, aan liefdevolle relaties en aan het besef dat elke levensfase haar eigen bijzondere momenten kent.
+            Leven is loslaten en vasthouden. Loslaten van onvervulde dromen en ambities, gemiste kansen, verbroken relaties en afgesloten levensfasen. Tegelijkertijd is leven ook vasthouden aan mooie herinneringen, aan alles wat van waarde is, aan liefdevolle relaties en aan het besef dat elke levensfase haar eigen bijzondere momenten kent.
 In de online cursus Levensverhalen schrijven ga je op een persoonlijke en creatieve manier met deze thema’s aan de slag.
 Onder deskundige begeleiding krijg je praktische handvatten aangereikt om herinneringen om te zetten in aansprekende verhalen. Je leert hoe je structuur aanbrengt, hoe je jouw eigen schrijfstijl ontwikkelt en hoe je met plezier en vertrouwen schrijft.
 
@@ -276,9 +276,9 @@ Want soms schuilt de grootste magie in het alledaagse          </details>
           Deze online cursus is speciaal ontworpen voor expats en reizigers die hun ervaringen in het buitenland op een creatieve manier willen vastleggen. Je leert hoe je levendige beschrijvingen maakt van nieuwe omgevingen, authentieke personages creëert gebaseerd op de mensen die je ontmoet, en hoe je culturele misverstanden en clashes kunt omzetten in boeiende verhalen.
           <details>
             <summary>Lees meer</summary>
-            Daarnaast besteden we aandacht aan de unieke uitdagingen die het schrijven als expat met zich meebrengt, zoals het vertalen van culturele nuances en het vinden van je plaats in een nieuwe omgeving. Deze cursus helpt je om jouw unieke perspectieven en verhalen te verkennen en uit te drukken. <br></br> Je wordt aangemoedigd om diep in een nieuwe cultuur te duiken en de verschillende aspecten daarvan te onderzoeken en te beschrijven.
+            Daarnaast besteden we aandacht aan de unieke uitdagingen die het leven als expat met zich meebrengt, zoals het vertalen van culturele nuances en het vinden van je plaats in een nieuwe omgeving. Deze cursus helpt je om jouw unieke perspectieven en verhalen te verkennen en uit te drukken. <br></br> Je wordt aangemoedigd om diep in een nieuwe cultuur te duiken en de verschillende aspecten daarvan te onderzoeken en te beschrijven.
 
-Onze schrijfcoach staat bovendien klaar om je te begeleiden bij het omgaan met de emoties die kunnen opkomen tijdens het schrijven. <br></br>Of het nu gaat om nostalgie, heimwee, of het gevoel van vervreemding, we helpen je om deze gevoelens om te zetten in krachtige verhalen die jouw lezers zullen raken.
+
 
 Of je nu schrijft om herinneringen vast te leggen, anderen te inspireren met je verhalen, of om simpelweg je ervaringen te verwerken, deze cursus geeft je de tools om je reisverhalen tot leven te brengen.
           </details>
@@ -301,13 +301,14 @@ In deze lessen maak je kennis met verschillende leeftijdscategorieën en onderzo
 
           <div id="thrillers" className = "thrillers light-blue-block ">
         <p>
-          <strong>Thrillers & detectives schrijven </strong>
+          <strong>Thrillers & detectives schrijven, de kunst van een spannend verhaal. </strong>
           <br style={{ marginBottom: "5px" }} />
-          In de online cursus Thrillers schrijven maak je kennis met de basisvaardigheden van het schrijversvak, met natuurlijk het accent op… spanning!
-Leer hoe je een geloofwaardig en meeslepend plot opbouwt, hoe cliffs, timing en tijd bijdragen aan een spannend verhaal, en hoe je levensechte karakters tot leven brengt. Ook duik je in de verschillende thrillergenres.
+         Hoe bouw je spanning op? Hoe creëer je personages die de lezer blijven boeien? Hoe creëer je verwachtingen, geheimen en onverwachte wendingen? En hoe zorg je ervoor dat je lezer, ook al is het allang bedtijd, tóch nog die volgende bladzijde wil omslaan?
+Tijdens deze schrijfcursus duiken we in de fascinerende wereld van thrillers en detectives. Want wat maakt een verhaal eigenlijk spannend? En welke schrijftechnieken kun je inzetten om die spanning op te bouwen en vast te houden?
+
           <details>
             <summary>Lees meer</summary>
-           Tijdens de cursus ontdek je het verschil tussen thrillers en detectives, leer je hoe je de lezer tot het einde geboeid houdt en hoe je een echte pageturner schrijft. Je oefent met plotwendingen, spanning opbouwen en het slim doseren van informatie, zodat jouw verhaal van begin tot eind de lezer op het puntje van de stoel houdt.
+Aan de hand van inspirerende en ambachtelijke schrijfoefeningen gaan we aan de slag met personages en hun motieven, perspectief, dialogen en het ontwikkelen van een spannende plot. We besteden aandacht aan onverwachte plotwendingen, cliffhangers en red herrings (valse aanwijzingen waarmee je de lezer op het verkeerde been zet). Je ontdekt hoe je informatie zorgvuldig doseert, nieuwsgierigheid wekt en de spanning steeds verder opvoert.
           </details>
         </p>
         </div>
@@ -324,7 +325,7 @@ Leer hoe je een geloofwaardig en meeslepend plot opbouwt, hoe cliffs, timing en 
     In deze cursus duiken we samen in de wereld van het theater. Je leert stap voor stap hoe je een theaterstuk kunt schrijven, waarbij de ambachtelijke aspecten van dit bijzondere genre centraal staan.
   <details>
     <summary>Lees meer</summary>
-    <p>Onder begeleiding van onze ervaren trainers werk je aan:</p>
+    <p>Onder begeleiding van onze ervaren schrijfdocent en theatermaker werk je aan:</p>
     <ul>
       <li>Structuur: Hoe bouw je een theaterstuk op dat het publiek van begin tot eind boeit?</li>
       <li>Personages: Hoe creëer je gelaagde, geloofwaardige personages die het verhaal dragen?</li>
